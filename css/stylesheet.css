@@ -1,0 +1,488 @@
+header {
+  height: 70px;
+  display: grid;
+  background-color: #fff;
+  box-shadow: 0px 15px 20px 0px rgba(0, 0, 0, 0.05);
+}
+
+.HeaderContainer {
+  align-items: center;
+  height: 100%;
+  margin: 0 36px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.HeaderLogo-pc {
+  display: block;
+  width: 185px;
+  height: 20px;
+  align-items: center;
+}
+
+.HeaderLogo-pc:hover {
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.HeaderLogo-sp {
+  display: none;
+  width: 148px;
+  height: 16px;
+  align-items: center;
+}
+
+.HeaderLogo-sp:hover {
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.HeaderLogo__image {
+  width: 100%;
+  height: 100%;
+}
+
+.overlay {
+  display: none;
+}
+
+.HeaderNav {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.Hamburger__checkbox {
+  display: none;
+}
+
+.HeaderNavHamburger {
+  display: none;
+}
+
+.HeaderNavHamburger__line {
+  display: none;
+}
+
+.HeaderNavList {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.HeaderNavListItem {
+  margin-right: 45px;
+  display: block;
+
+}
+
+.HeaderNavListItem__link {
+  display: block;
+  font-family: "Lato", sans-serif;
+  color: #333;
+  cursor: pointer;
+}
+
+.HeaderNavListItem__link:hover {
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.HeaderNavListItem__link>span:first-child {
+  display: block;
+  font-family: "Lato", sans-serif;
+  text-align: center;
+  font-weight: bold;
+  font-size: 12px;
+  line-height: 14.4px;
+}
+
+.HeaderNavListItem__link>span:last-child {
+  display: block;
+  font-family: "Lato", sans-serif;
+  text-align: center;
+  font-weight: bold;
+  font-size: 10px;
+  line-height: 14.4px;
+}
+
+.HeaderNavListItem:last-of-type {
+  margin-right: 0;
+}
+
+.HeaderNavListItem__button {
+  align-items: center;
+  background-color: #F79214;
+  border-radius: 38px;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  font-weight: 700;
+  height: 64px;
+  justify-content: center;
+  text-decoration: none;
+  text-align: center;
+  width: 100%;
+  font-size: 12px;
+  height: 40px;
+  padding: 0 20px;
+}
+
+.HeaderNavListItem__button:hover {
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.FirstView {
+  height: 739px;
+  position: relative;
+}
+
+.FirstView__bg-image {
+  z-index: -1;
+  position: absolute;
+}
+
+.FirstView__bg-image--left-rectangle {
+  width: 348px;
+  height: 348px;
+  top: -70px;
+  left: 0;
+}
+
+.FirstView__bg-image--right-rectangle {
+  width: 348px;
+  height: 348px;
+  right: 0;
+  bottom: 70px;
+}
+
+.FirstView__bg-image--fill-rectangle {
+  top: 84px;
+  left: -70px;
+  height: 527px;
+  width: 527px;
+}
+
+.FirstView__bg-image--main-visual {
+  top: -70px;
+  right: 0;
+  width: 775px;
+}
+
+.FirstView__whole-image {
+  display: none;
+}
+
+.FirstView__container {
+  max-width: 1040px;
+  margin: 0 auto;
+  position: relative;
+  padding-top: 219px;
+}
+
+.FirstViewContent {
+  position: relative;
+  width: fit-content;
+}
+
+.FirstViewContent__title {
+  color: #333;
+  font-family: "Lato", sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 63px;
+  margin-bottom: 16px;
+}
+
+.FirstViewContent__badge-image {
+  position: absolute;
+  width: 204px;
+  height: 204px;
+  top: -105px;
+  right: -150px;
+}
+
+.FirstViewContent__button {
+  color: #fff;
+  align-items: center;
+  background-color: #F79214;
+  border: none;
+  border-radius: 38px;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  font-weight: 700;
+  height: 64px;
+  justify-content: center;
+  text-decoration: none;
+  text-align: center;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.FirstViewContent__button:hover {
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.FirstViewContent__caption {
+  font-size: 12px;
+  line-height: 16px;
+  font-family: "游ゴシック", YuGothic, "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 1080px) {
+  .HeaderNav {
+    position: fixed;
+    top: 70px;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    transform: translateX(100%);
+    transition: transform 0.5s;
+    z-index: 30;
+    pointer-events: none;
+    display: block;
+  }
+
+  .HeaderNavList {
+    display: block;
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 75px;
+    color: #fff;
+    background-color: rgba(0, 0, 0, 0.8);
+    -webkit-overflow-scrolling: touch;
+    height: 100%;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .HeaderNavList span {
+    color: #fff;
+  }
+
+  .HeaderNavList span:first-child {
+    font-size: 16px;
+    letter-spacing: 5px;
+  }
+
+  .HeaderNavList span:last-child {
+    font-size: 12px;
+    margin-top: 10px;
+    color: #F79214;
+    letter-spacing: 2px;
+  }
+
+  .HeaderNavListItem__button {
+    font-size: 16px;
+    margin: 0 auto;
+    height: 60px;
+    width: 250px;
+  }
+
+  .HeaderNavListItem:last-child {
+    margin-top: 20px;
+  }
+
+  .Hamburger__checkbox:checked~.HeaderNav {
+    transform: translateX(0);
+    pointer-events: auto;
+  }
+
+  .HeaderNavListItem {
+    margin: 0 auto;
+  }
+
+  .HeaderNavListItem__link {
+    padding: 20px 0;
+  }
+
+  .NavMenu__list {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    margin: 0;
+    flex-direction: column;
+  }
+
+  .Hamburger__checkbox:checked~.HeaderNavHamburger {
+    pointer-events: auto;
+  }
+
+  .Hamburger__checkbox:checked~.NavMenu .NavMenu__panel {
+    transform: translateX(0);
+    pointer-events: auto;
+  }
+
+  .HeaderNavHamburger {
+    cursor: pointer;
+    display: block;
+    position: relative;
+    width: 24px;
+    height: 17px;
+    margin-right: 0;
+    z-index: 100;
+  }
+
+  .HeaderNavHamburger__line {
+    position: absolute;
+    display: block;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #A2A2A4;
+    border-radius: 10px;
+    transition: transform .28s ease, opacity .18s ease, background-color .2s;
+    transform-origin: center;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+
+  .HeaderNavHamburger__line:nth-child(1) {
+    top: 0;
+    transform: translateY(0);
+  }
+
+  .HeaderNavHamburger__line:nth-child(2) {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .HeaderNavHamburger__line:nth-child(3) {
+    top: 100%;
+    transform: translateY(-100%);
+  }
+
+  .Hamburger__checkbox:checked+.HeaderNavHamburger .HeaderNavHamburger__line:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+
+  .Hamburger__checkbox:checked+.HeaderNavHamburger .HeaderNavHamburger__line:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+
+  .Hamburger__checkbox:checked+.HeaderNavHamburger .HeaderNavHamburger__line:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+  .FirstView__container {
+    max-width: none;
+    padding-left: 36px;
+    padding-right: 36px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .header {
+    height: 40px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+
+  .HeaderContainer {
+    position: relative;
+    max-width: 100%;
+    margin: 0 16px;
+  }
+
+  .HeaderLogo-pc {
+    display: none;
+  }
+
+  .HeaderLogo-sp {
+    display: block;
+    width: 148px;
+    height: 16px;
+    align-items: center;
+  }
+
+  .Hamburger__checkbox:checked+.HeaderNavHamburger .HeaderNavHamburger__line:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+
+  .Hamburger__checkbox:checked+.HeaderNavHamburger .HeaderNavHamburger__line:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+
+  .Hamburger__checkbox:checked+.HeaderNavHamburger .HeaderNavHamburger__line:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+
+  .FirstView {
+    height: 739px;
+    position: relative;
+  }
+
+  .FirstView__bg-image {
+    display: none;
+  }
+
+  .FirstView__whole-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 7px;
+  }
+
+  .FirstView__container {
+    padding-top: 0;
+    padding-bottom: 20px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .FirstViewContent__title {
+    font-size: 22px;
+    line-height: 36px;
+    position: relative;
+    width: fit-content;
+  }
+
+  .FirstViewContent__badge-image {
+    height: 102px;
+    width: 102px;
+    top: -20px;
+    right: -110px;
+  }
+}
+
+@media screen and (max-width: 414px) {
+  .header {
+    height: 48px;
+    padding: 0;
+  }
+
+  .HeaderNavHamburger {
+    height: 12px;
+    width: 18px;
+  }
+
+  .HeaderNav {
+    top: 48px;
+  }
+
+  .Hamburger__checkbox:checked+.HeaderNavHamburger .HeaderNavHamburger__line:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+  }
+
+  .Hamburger__checkbox:checked+.HeaderNavHamburger .HeaderNavHamburger__line:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+
+  .Hamburger__checkbox:checked+.HeaderNavHamburger .HeaderNavHamburger__line:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+  }
+
+}
